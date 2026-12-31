@@ -20,5 +20,9 @@ Thank you for your interest in this study!. If you found our work interesting, y
 - Mastrantoni L, Garufi G, Di Monte E, Maliziola N, Pasqualoni M, Pontolillo L, et al. *Adjuvant denosumab in early breast cancer: a systematic review and meta-analysis of randomized controlled clinical trials.* Ther Adv Med Oncol 2023;15. https://doi.org/10.1177/17588359231173180.
 - Giordano G, Mastrantoni L, Landi F. *Development and Validation of Quantile Regression Forests for Prediction of Reference Quantiles in Handgrip and Chair‐Stand Test.* J Cachexia Sarcopenia Muscle 2025;16. https://doi.org/10.1002/jcsm.13868.
 
+## License
+- **Code and models** (`Models/` and everything not listed below): [MIT License](LICENSE).
+- **Data** (`Data/`): [CC BY-NC 4.0](LICENSE-DATA), free for non-commercial use with citation of the original publications.
+
 ## Contact
 *Mastrantoni Luca [luca.mastrantoni01@icatt.it]*
