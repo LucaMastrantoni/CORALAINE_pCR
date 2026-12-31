@@ -1,0 +1,8 @@
+Data License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+The following files in this repository are NOT covered by the MIT License in
+`LICENSE`. They are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
+
+  - Data/                          (all files, including train_dataset.xlsx,
+                                    test_dataset.xlsx and survival_data.xlsx)
